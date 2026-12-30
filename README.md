@@ -26,11 +26,11 @@ I am a Computer Science student at Dalhousie University with a focus on **Data S
 * **Key Achievement:** Engineered a "memory" system that detects duplicate tickets to prevent redundant LLM calls, and a reasoning layer that uses RAG to check company policies before drafting responses.
 * [View Repository]([https://github.com/Abdrahim-123/My-n8n-projects])
 
-### 2. [Task Manager Pro](https://task-manager-pro-git-main-abdul-rahims-projects-15b82580.vercel.app/)
+### 2. [Task Manager Pro](https://task-manager-pro-delta.vercel.app/)
 *A production-ready productivity application featuring a modern Glassmorphism UI.*
 * **Tech Stack:** MongoDB, Express.js, React, Node.js (MERN), JWT Authentication.
 * **Key Achievement:** Implemented secure authentication with Bcrypt/JWT and built a responsive dashboard that handles complex CRUD operations.
-* [View Live Demo](https://task-manager-pro-git-main-abdul-rahims-projects-15b82580.vercel.app/) | [View Code]([https://github.com/Abdrahim-123/task-manager-pro])
+* [View Live Demo](https://task-manager-pro-delta.vercel.app/) | [View Code]([https://github.com/Abdrahim-123/task-manager-pro])
 
 ### 3. [Packet Capture Logger]([LINK_TO_GITHUB_REPO])
 *A Python-based network analysis tool for real-time traffic monitoring.*
